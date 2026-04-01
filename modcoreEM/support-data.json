@@ -1,9 +1,12 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "extensions": [
     {
       "id": "mdgdgngkilficbgibbfjccbodbimealm",
       "name": "modcore Extension Manager",
+      "developerName": "modcore",
+      "description": "A powerful extension manager for Chrome that helps you organize, inspect, and control your browser extensions with ease.",
+      "supportEmail": "NGDE@WEB.DE",
       "support": {
         "Patreon": "https://patreon.com/cw/modcore",
         "Documentation": "https://sites.google.com/view/modcore-em-help/",
@@ -13,8 +16,12 @@
     {
       "id": "another-unique-extension-id-abc123",
       "name": "Another Great Tool",
+      "developerName": "Developer Name",
+      "description": "A brief description of what this extension does and its main features.",
+      "supportEmail": "dev@example.com",
       "support": {
-        "GitHub": "https://github.com/sponsors/developer-name"
+        "GitHub": "https://github.com/sponsors/developer-name",
+        "Ko-fi": "https://ko-fi.com/developername"
       }
     }
   ]
