@@ -1,0 +1,14 @@
+{
+  "category_id": "shopping-coupon-finders",
+  "name": "Shopping Coupon Finders",
+  "description": "Multiple coupon extensions may override each other's functionality, preventing you from automatically applying the best available deals or causing checkout issues.",
+  "conflict_level": "medium",
+  "recommended_action": "Choose your preferred coupon extension and disable or remove others. You can always enable another if a specific deal requires it.",
+  "extension_ids": [
+    "nenlahapcbofgnanklpelkaejcehkggg",
+    "bmnlcjabgnpnenekpadlanbbkooimhnj",
+    "khhckppjhonfmcpegdmfmlgjpibogfkd",
+    "ehghoimnpgpdffdbanffgbldlgpnemdf"
+  ],
+  "source_url": "https://support.google.com/chrome_webstore/answer/2664769"
+}

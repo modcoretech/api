@@ -1,0 +1,16 @@
+{
+  "category_id": "screenshot-screen-recorders",
+  "name": "Screenshot/Screen Recorders",
+  "description": "Using more than one screenshot or screen recording tool may lead to hotkey conflicts, unexpected capture behavior, or resource contention, slowing down your system.",
+  "conflict_level": "low",
+  "recommended_action": "Stick to one primary screenshot or screen recording tool to avoid conflicts and ensure reliable functionality.",
+  "extension_ids": [
+    "hniebljpgcogalllopnjokppmgbhaden",
+    "eclbecdgdoahkliaijlpkigldlkojjdn",
+    "mmeijimgabbpbgpdklnllpncmdofkcpn",
+    "nlipoenfbbikpbjkfpfillcgkoblgpmj",
+    "liecbddmkiiihnedobmlmillhodjkdmb",
+    "blipmdconlkpinefehnmjammfjpmpbjk"
+  ],
+  "source_url": "https://support.google.com/chrome_webstore/answer/2664769"
+}

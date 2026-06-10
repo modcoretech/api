@@ -1,0 +1,13 @@
+{
+  "category_id": "grammar-checkers",
+  "name": "Grammar & Writing Assistants",
+  "description": "Multiple grammar checking extensions can interfere with each other's text analysis, causing performance issues, conflicting suggestions, or text input problems.",
+  "conflict_level": "medium",
+  "recommended_action": "Choose one grammar checking extension and disable others to ensure consistent writing assistance.",
+  "extension_ids": [
+    "kbfnbcaeplbcioakkpcpgfkobkghlhen",
+    "lfhngppjjokndfhbkmpgfdpefmojdmhn",
+    "olnopdgccohnidjmamnjlkbapjfnipgc"
+  ],
+  "source_url": "https://support.google.com/chrome_webstore/answer/2664769"
+}

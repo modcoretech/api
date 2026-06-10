@@ -1,0 +1,16 @@
+{
+  "category_id": "vpn-services",
+  "name": "VPN Services",
+  "description": "Activating multiple VPN extensions simultaneously can lead to network conflicts, unstable connections, IP address leaks, or significantly reduced browsing speed.",
+  "conflict_level": "critical",
+  "recommended_action": "Use only one VPN extension at a time. If you need different VPN services, ensure only one is enabled when in use.",
+  "extension_ids": [
+    "bihmplhobchoageeokmgbdihknkjbknd",
+    "omextjvepefiiawknfcfcbecgbprfhgn",
+    "mpfjocjhfcpddlpfpfgjphpijddhhjlb",
+    "fdcgdnkidjaadafnichpbafifphefapj",
+    "bikoocchboflfmgaijbemciddpjbgg1",
+    "padekgcemlokbadohgkifijomclgigjf"
+  ],
+  "source_url": "https://sites.google.com/view/ng-extension-manager/why-you-shouldnt-use-two-vpn-services-at-the-same-time"
+}

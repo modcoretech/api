@@ -1,0 +1,13 @@
+{
+  "category_id": "dark-mode-extensions",
+  "name": "Dark Mode Extensions",
+  "description": "Running multiple dark mode extensions simultaneously can cause visual glitches, website rendering issues, and performance degradation due to conflicting CSS injections.",
+  "conflict_level": "low",
+  "recommended_action": "Use only one dark mode extension. Browser-built-in dark mode is preferred for best compatibility.",
+  "extension_ids": [
+    "pjabknndiglcpejaehmplbhmfdjghdph",
+    "eimadpbcbfnmbkopoojfekhnkhdbieeh",
+    "dmghijelimhndkbmpgbldicpogfkceaj"
+  ],
+  "source_url": "https://support.google.com/chrome_webstore/answer/2664769"
+}

@@ -1,0 +1,15 @@
+{
+  "category_id": "tab-managers",
+  "name": "Tab Managers",
+  "description": "Using several tab management extensions can lead to conflicts in organizing, suspending, or restoring tabs, potentially resulting in lost sessions or unexpected tab behavior.",
+  "conflict_level": "medium",
+  "recommended_action": "Select one primary tab manager that best suits your workflow and keep it active. Disable or remove redundant ones.",
+  "extension_ids": [
+    "ailcmbgekjpnablpdkmaaccecekgdhlh",
+    "icbcnjlaegndjabnjbaeihnnmidbfigk",
+    "iofngkkljgebpllggmdpcldpifhdckkg",
+    "klbibkeccnjlkjkiokjodocebajanakg",
+    "fiabciakcmgepblmdkmemdbbkilneeeh"
+  ],
+  "source_url": "https://support.google.com/chrome_webstore/answer/2664769"
+}

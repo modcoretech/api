@@ -1,0 +1,13 @@
+{
+  "category_id": "new-tab-redirects",
+  "name": "New Tab Customizers",
+  "description": "Multiple new tab extensions will conflict with each other, causing redirect loops, broken new tab pages, or unwanted homepage changes.",
+  "conflict_level": "medium",
+  "recommended_action": "Keep only one new tab customization extension active.",
+  "extension_ids": [
+    "glckmpfajbjppappjlnhhlofhdhlcgaj",
+    "icpgjfneehieebagbmgelnmpkifkdgih",
+    "flejfnmjndcdldfngjdfkjcmmfjmfgfc"
+  ],
+  "source_url": "https://support.google.com/chrome_webstore/answer/2664769"
+}

@@ -1,0 +1,22 @@
+{
+  "version": "6.0.0",
+  "last_updated": "2026-06-10T00:00:00Z",
+  "schema_version": "1",
+  "endpoints": {
+    "conflicts": {
+      "base_path": "conflicts/",
+      "categories": {
+        "ad-blockers": "conflicts/ad-blockers.json",
+        "vpn-services": "conflicts/vpn-services.json",
+        "shopping-coupon-finders": "conflicts/shopping-coupon-finders.json",
+        "tab-managers": "conflicts/tab-managers.json",
+        "proxy-network-controllers": "conflicts/proxy-network-controllers.json",
+        "screenshot-screen-recorders": "conflicts/screenshot-screen-recorders.json",
+        "password-managers": "conflicts/password-managers.json",
+        "grammar-checkers": "conflicts/grammar-checkers.json",
+        "dark-mode-extensions": "conflicts/dark-mode-extensions.json",
+        "new-tab-redirects": "conflicts/new-tab-redirects.json"
+      }
+    }
+  }
+}

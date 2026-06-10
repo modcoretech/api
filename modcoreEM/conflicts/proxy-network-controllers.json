@@ -1,0 +1,13 @@
+{
+  "category_id": "proxy-network-controllers",
+  "name": "Proxy/Network Controllers",
+  "description": "Multiple extensions attempting to control network proxy settings or modify network requests can cause severe connectivity issues, internet instability, or expose your browsing data.",
+  "conflict_level": "critical",
+  "recommended_action": "Only one network or proxy control extension should be active at any given time to prevent network disruptions and security risks.",
+  "extension_ids": [
+    "eppiocemhmnlbhjplcgkofciiegomcon",
+    "fgddmllnllkalaagkghckoinaemmogpe",
+    "agbohcjlbkmjbhmkngohighagpdkockc"
+  ],
+  "source_url": "https://sites.google.com/view/ng-extension-manager/why-you-shouldnt-run-multiple-proxy-or-network-controller-tools"
+}

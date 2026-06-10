@@ -1,0 +1,17 @@
+{
+  "category_id": "ad-blockers",
+  "name": "Ad Blockers",
+  "description": "Running multiple ad blockers can slow down your browser, consume more resources, and cause websites to display incorrectly or break entirely.",
+  "conflict_level": "high",
+  "recommended_action": "Keep only one active ad blocker. Disable or remove others to ensure optimal performance and website compatibility.",
+  "extension_ids": [
+    "cjpalhdlnbpafiamejdnhcphjbkeiagm",
+    "gighmmpiobklfepjocnamgkkbiglidom",
+    "cfhdojbkjhnklbpkdaibdccddilifddb",
+    "bgnkhhnnamicmpeenaelnjfhikgbkllg",
+    "ddkjiahejlhfcafbddmgiahcphecmpfh",
+    "pdffkfellgipmhklpdmokmckkkfcopbh",
+    "lfmihhihglmemglopadopdgbjleicipp"
+  ],
+  "source_url": "https://sites.google.com/view/ng-extension-manager/why-you-shouldnt-use-multiple-ad-blockers"
+}
