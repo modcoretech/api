@@ -1,1 +1,736 @@
-
+{
+ "schema": 1,
+ "updated": "2026-12-25",
+ "about": "modcore Image Studio model catalog. Every file is a public, non-gated Hugging Face file. Text encoders are uncensored (abliterated) wherever the model uses an LLM encoder; CLIP and T5 encoders carry no refusal behaviour.",
+ "families": [
+  {
+   "id": "flux2",
+   "name": "FLUX.2 klein",
+   "blurb": "Newest FLUX family. Draws and edits pictures. Recommended."
+  },
+  {
+   "id": "zimage",
+   "name": "Z-Image",
+   "blurb": "Sharp, photographic, quick at 8 steps."
+  },
+  {
+   "id": "qwen",
+   "name": "Qwen-Image",
+   "blurb": "Best at text inside pictures, and strong at editing."
+  },
+  {
+   "id": "flux1",
+   "name": "FLUX.1",
+   "blurb": "The classic FLUX models, including Kontext for editing."
+  },
+  {
+   "id": "chroma",
+   "name": "Chroma",
+   "blurb": "An open, uncensored model built on FLUX.1 schnell."
+  },
+  {
+   "id": "sd3",
+   "name": "Stable Diffusion 3.5",
+   "blurb": "Large and medium Stable Diffusion 3.5."
+  },
+  {
+   "id": "sdxl",
+   "name": "Stable Diffusion XL",
+   "blurb": "Light, fast, with a huge LoRA ecosystem."
+  },
+  {
+   "id": "sd1",
+   "name": "Stable Diffusion 1.x and Turbo",
+   "blurb": "Very light. Runs on small GPUs."
+  }
+ ],
+ "models": [
+  {
+   "id": "flux2-klein",
+   "family": "flux2",
+   "name": "FLUX.2 klein 4B",
+   "desc": "Fast. Great for trying ideas and editing pictures.",
+   "badge": "",
+   "kind": "fast",
+   "speed": 3,
+   "quality": 2,
+   "vram": 8,
+   "size": 7036000000,
+   "refs": true,
+   "refsOnly": false,
+   "note": "",
+   "files": [
+    {
+     "role": "diffusion",
+     "repo": "leejet/FLUX.2-klein-4B-GGUF",
+     "file": "flux-2-klein-4b-Q8_0.gguf"
+    },
+    {
+     "role": "vae",
+     "repo": "Comfy-Org/flux2-klein-4B",
+     "file": "split_files/vae/flux2-vae.safetensors"
+    },
+    {
+     "role": "llm",
+     "repo": "WeReCooking/flux2-klein-4B-uncensored-text-encoder",
+     "file": "qwen3-4b-abl-q4_0.gguf"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler",
+    "extra": ""
+   }
+  },
+  {
+   "id": "flux2-klein-base",
+   "family": "flux2",
+   "name": "FLUX.2 klein 4B Base",
+   "desc": "Follows long prompts closely and supports Avoid. Slower.",
+   "badge": "",
+   "kind": "precise",
+   "speed": 1,
+   "quality": 3,
+   "vram": 8,
+   "size": 7036000000,
+   "refs": true,
+   "refsOnly": false,
+   "note": "",
+   "files": [
+    {
+     "role": "diffusion",
+     "repo": "leejet/FLUX.2-klein-base-4B-GGUF",
+     "file": "flux-2-klein-base-4b-Q8_0.gguf"
+    },
+    {
+     "role": "vae",
+     "repo": "Comfy-Org/flux2-klein-4B",
+     "file": "split_files/vae/flux2-vae.safetensors"
+    },
+    {
+     "role": "llm",
+     "repo": "WeReCooking/flux2-klein-4B-uncensored-text-encoder",
+     "file": "qwen3-4b-abl-q4_0.gguf"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 20,
+    "cfg": 4.0,
+    "sampler": "euler",
+    "extra": ""
+   }
+  },
+  {
+   "id": "flux2-klein-9b",
+   "family": "flux2",
+   "name": "FLUX.2 klein 9B",
+   "desc": "Finer detail, better faces and hands. Needs a stronger GPU.",
+   "badge": "Personal use only",
+   "kind": "fast",
+   "speed": 2,
+   "quality": 3,
+   "vram": 12,
+   "size": 10636000000,
+   "refs": true,
+   "refsOnly": false,
+   "note": "",
+   "files": [
+    {
+     "role": "diffusion",
+     "repo": "leejet/FLUX.2-klein-9B-GGUF",
+     "file": "flux-2-klein-9b-Q4_0.gguf"
+    },
+    {
+     "role": "vae",
+     "repo": "Comfy-Org/flux2-klein-4B",
+     "file": "split_files/vae/flux2-vae.safetensors"
+    },
+    {
+     "role": "llm",
+     "repo": "mradermacher/Huihui-Qwen3-8B-abliterated-v2-GGUF",
+     "file": "Huihui-Qwen3-8B-abliterated-v2.Q4_K_M.gguf"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler",
+    "extra": ""
+   }
+  },
+  {
+   "id": "flux2-klein-9b-base",
+   "family": "flux2",
+   "name": "FLUX.2 klein 9B Base",
+   "desc": "Most exact, with Avoid support. Slowest.",
+   "badge": "Personal use only",
+   "kind": "precise",
+   "speed": 1,
+   "quality": 3,
+   "vram": 12,
+   "size": 10636000000,
+   "refs": true,
+   "refsOnly": false,
+   "note": "",
+   "files": [
+    {
+     "role": "diffusion",
+     "repo": "leejet/FLUX.2-klein-base-9B-GGUF",
+     "file": "flux-2-klein-base-9b-Q4_0.gguf"
+    },
+    {
+     "role": "vae",
+     "repo": "Comfy-Org/flux2-klein-4B",
+     "file": "split_files/vae/flux2-vae.safetensors"
+    },
+    {
+     "role": "llm",
+     "repo": "mradermacher/Huihui-Qwen3-8B-abliterated-v2-GGUF",
+     "file": "Huihui-Qwen3-8B-abliterated-v2.Q4_K_M.gguf"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 20,
+    "cfg": 4.0,
+    "sampler": "euler",
+    "extra": ""
+   }
+  },
+  {
+   "id": "zimage-turbo",
+   "family": "zimage",
+   "name": "Z-Image Turbo",
+   "desc": "Photo-real and quick: 8 steps. A very good all-rounder.",
+   "badge": "",
+   "kind": "fast",
+   "speed": 3,
+   "quality": 3,
+   "vram": 8,
+   "size": 9312745092,
+   "refs": false,
+   "refsOnly": false,
+   "note": "",
+   "files": [
+    {
+     "role": "diffusion",
+     "repo": "leejet/Z-Image-Turbo-GGUF",
+     "file": "z_image_turbo-Q8_0.gguf"
+    },
+    {
+     "role": "vae",
+     "repo": "Comfy-Org/z_image_turbo",
+     "file": "split_files/vae/ae.safetensors"
+    },
+    {
+     "role": "llm",
+     "repo": "WeReCooking/flux2-klein-4B-uncensored-text-encoder",
+     "file": "qwen3-4b-abl-q4_0.gguf"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 8,
+    "cfg": 1.0,
+    "sampler": "euler",
+    "extra": ""
+   }
+  },
+  {
+   "id": "zimage-base",
+   "family": "zimage",
+   "name": "Z-Image Base",
+   "desc": "More variety and control than Turbo, with Avoid support. Slower.",
+   "badge": "",
+   "kind": "precise",
+   "speed": 1,
+   "quality": 3,
+   "vram": 8,
+   "size": 6585419524,
+   "refs": false,
+   "refsOnly": false,
+   "note": "",
+   "files": [
+    {
+     "role": "diffusion",
+     "repo": "unsloth/Z-Image-GGUF",
+     "file": "z-image-Q4_K_M.gguf"
+    },
+    {
+     "role": "vae",
+     "repo": "Comfy-Org/z_image_turbo",
+     "file": "split_files/vae/ae.safetensors"
+    },
+    {
+     "role": "llm",
+     "repo": "WeReCooking/flux2-klein-4B-uncensored-text-encoder",
+     "file": "qwen3-4b-abl-q4_0.gguf"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 28,
+    "cfg": 4.0,
+    "sampler": "euler",
+    "extra": ""
+   }
+  },
+  {
+   "id": "qwen-image",
+   "family": "qwen",
+   "name": "Qwen-Image",
+   "desc": "Draws readable text, signs and posters. Heavy: wants a strong GPU.",
+   "badge": "",
+   "kind": "precise",
+   "speed": 1,
+   "quality": 3,
+   "vram": 16,
+   "size": 16789654118,
+   "refs": false,
+   "refsOnly": false,
+   "note": "",
+   "files": [
+    {
+     "role": "diffusion",
+     "repo": "QuantStack/Qwen-Image-GGUF",
+     "file": "Qwen_Image-Q4_0.gguf"
+    },
+    {
+     "role": "vae",
+     "repo": "QuantStack/Qwen-Image-GGUF",
+     "file": "VAE/Qwen_Image-VAE.safetensors"
+    },
+    {
+     "role": "llm",
+     "repo": "mradermacher/Qwen2.5-VL-7B-Instruct-abliterated-GGUF",
+     "file": "Qwen2.5-VL-7B-Instruct-abliterated.Q4_K_M.gguf"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 20,
+    "cfg": 2.5,
+    "sampler": "euler",
+    "extra": "--flow-shift 3"
+   }
+  },
+  {
+   "id": "qwen-image-edit",
+   "family": "qwen",
+   "name": "Qwen-Image Edit 2509",
+   "desc": "Edits pictures from instructions, using one or more references. Edit only.",
+   "badge": "",
+   "kind": "precise",
+   "speed": 1,
+   "quality": 3,
+   "vram": 16,
+   "size": 17718271302,
+   "refs": true,
+   "refsOnly": true,
+   "note": "",
+   "files": [
+    {
+     "role": "diffusion",
+     "repo": "QuantStack/Qwen-Image-Edit-2509-GGUF",
+     "file": "Qwen-Image-Edit-2509-Q4_0.gguf"
+    },
+    {
+     "role": "vae",
+     "repo": "QuantStack/Qwen-Image-GGUF",
+     "file": "VAE/Qwen_Image-VAE.safetensors"
+    },
+    {
+     "role": "llm",
+     "repo": "mradermacher/Qwen2.5-VL-7B-Instruct-abliterated-GGUF",
+     "file": "Qwen2.5-VL-7B-Instruct-abliterated.Q4_K_M.gguf"
+    },
+    {
+     "role": "vision",
+     "repo": "mradermacher/Qwen2.5-VL-7B-Instruct-abliterated-GGUF",
+     "file": "Qwen2.5-VL-7B-Instruct-abliterated.mmproj-Q8_0.gguf"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 20,
+    "cfg": 2.5,
+    "sampler": "euler",
+    "extra": "--flow-shift 3"
+   }
+  },
+  {
+   "id": "flux1-schnell",
+   "family": "flux1",
+   "name": "FLUX.1 schnell",
+   "desc": "Four steps, clean results, fully open license.",
+   "badge": "Apache 2.0",
+   "kind": "fast",
+   "speed": 2,
+   "quality": 2,
+   "vram": 10,
+   "size": 12359990324,
+   "refs": false,
+   "refsOnly": false,
+   "note": "",
+   "files": [
+    {
+     "role": "diffusion",
+     "repo": "leejet/FLUX.1-schnell-gguf",
+     "file": "flux1-schnell-q4_0.gguf"
+    },
+    {
+     "role": "vae",
+     "repo": "Comfy-Org/z_image_turbo",
+     "file": "split_files/vae/ae.safetensors"
+    },
+    {
+     "role": "clip_l",
+     "repo": "comfyanonymous/flux_text_encoders",
+     "file": "clip_l.safetensors"
+    },
+    {
+     "role": "t5xxl",
+     "repo": "comfyanonymous/flux_text_encoders",
+     "file": "t5xxl_fp8_e4m3fn.safetensors"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler",
+    "extra": ""
+   }
+  },
+  {
+   "id": "flux1-dev",
+   "family": "flux1",
+   "name": "FLUX.1 dev",
+   "desc": "Rich detail and strong prompt following.",
+   "badge": "Non-commercial",
+   "kind": "precise",
+   "speed": 1,
+   "quality": 3,
+   "vram": 10,
+   "size": 12400909620,
+   "refs": false,
+   "refsOnly": false,
+   "note": "",
+   "files": [
+    {
+     "role": "diffusion",
+     "repo": "leejet/FLUX.1-dev-gguf",
+     "file": "flux1-dev-q4_0.gguf"
+    },
+    {
+     "role": "vae",
+     "repo": "Comfy-Org/z_image_turbo",
+     "file": "split_files/vae/ae.safetensors"
+    },
+    {
+     "role": "clip_l",
+     "repo": "comfyanonymous/flux_text_encoders",
+     "file": "clip_l.safetensors"
+    },
+    {
+     "role": "t5xxl",
+     "repo": "comfyanonymous/flux_text_encoders",
+     "file": "t5xxl_fp8_e4m3fn.safetensors"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 20,
+    "cfg": 1.0,
+    "sampler": "euler",
+    "extra": ""
+   }
+  },
+  {
+   "id": "flux1-kontext",
+   "family": "flux1",
+   "name": "FLUX.1 Kontext dev",
+   "desc": "Changes a picture you give it: swap clothes, move objects, restyle. Edit only.",
+   "badge": "Non-commercial",
+   "kind": "precise",
+   "speed": 1,
+   "quality": 3,
+   "vram": 10,
+   "size": 12272721332,
+   "refs": true,
+   "refsOnly": true,
+   "note": "",
+   "files": [
+    {
+     "role": "diffusion",
+     "repo": "QuantStack/FLUX.1-Kontext-dev-GGUF",
+     "file": "flux1-kontext-dev-Q4_0.gguf"
+    },
+    {
+     "role": "vae",
+     "repo": "Comfy-Org/z_image_turbo",
+     "file": "split_files/vae/ae.safetensors"
+    },
+    {
+     "role": "clip_l",
+     "repo": "comfyanonymous/flux_text_encoders",
+     "file": "clip_l.safetensors"
+    },
+    {
+     "role": "t5xxl",
+     "repo": "comfyanonymous/flux_text_encoders",
+     "file": "t5xxl_fp8_e4m3fn.safetensors"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 20,
+    "cfg": 1.0,
+    "sampler": "euler",
+    "extra": ""
+   }
+  },
+  {
+   "id": "chroma1-hd",
+   "family": "chroma",
+   "name": "Chroma1 HD",
+   "desc": "Uncensored, varied, and responds well to Avoid.",
+   "badge": "Apache 2.0",
+   "kind": "precise",
+   "speed": 1,
+   "quality": 3,
+   "vram": 8,
+   "size": 10661293212,
+   "refs": false,
+   "refsOnly": false,
+   "note": "",
+   "files": [
+    {
+     "role": "diffusion",
+     "repo": "silveroxides/Chroma-GGUF",
+     "file": "Chroma1-HD/Chroma1-HD-Q4_0.gguf"
+    },
+    {
+     "role": "vae",
+     "repo": "Comfy-Org/z_image_turbo",
+     "file": "split_files/vae/ae.safetensors"
+    },
+    {
+     "role": "t5xxl",
+     "repo": "comfyanonymous/flux_text_encoders",
+     "file": "t5xxl_fp8_e4m3fn.safetensors"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 24,
+    "cfg": 4.0,
+    "sampler": "euler",
+    "extra": ""
+   }
+  },
+  {
+   "id": "sd35-large",
+   "family": "sd3",
+   "name": "Stable Diffusion 3.5 Large",
+   "desc": "Good prompt following and typography.",
+   "badge": "Community license",
+   "kind": "precise",
+   "speed": 1,
+   "quality": 3,
+   "vram": 16,
+   "size": 21464384098,
+   "refs": false,
+   "refsOnly": false,
+   "note": "Not yet tested on every card.",
+   "files": [
+    {
+     "role": "diffusion",
+     "repo": "Comfy-Org/stable-diffusion-3.5-fp8",
+     "file": "sd3.5_large_fp8_scaled.safetensors"
+    },
+    {
+     "role": "clip_l",
+     "repo": "Comfy-Org/stable-diffusion-3.5-fp8",
+     "file": "text_encoders/clip_l.safetensors"
+    },
+    {
+     "role": "clip_g",
+     "repo": "Comfy-Org/stable-diffusion-3.5-fp8",
+     "file": "text_encoders/clip_g.safetensors"
+    },
+    {
+     "role": "t5xxl",
+     "repo": "comfyanonymous/flux_text_encoders",
+     "file": "t5xxl_fp8_e4m3fn.safetensors"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 28,
+    "cfg": 4.5,
+    "sampler": "euler",
+    "extra": ""
+   }
+  },
+  {
+   "id": "sd35-medium",
+   "family": "sd3",
+   "name": "Stable Diffusion 3.5 Medium",
+   "desc": "Lighter than Large. Text encoders are built in.",
+   "badge": "Community license",
+   "kind": "precise",
+   "speed": 2,
+   "quality": 2,
+   "vram": 10,
+   "size": 11638004202,
+   "refs": false,
+   "refsOnly": false,
+   "note": "Not yet tested on every card.",
+   "files": [
+    {
+     "role": "model",
+     "repo": "Comfy-Org/stable-diffusion-3.5-fp8",
+     "file": "sd3.5_medium_incl_clips_t5xxlfp8scaled.safetensors"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 28,
+    "cfg": 4.5,
+    "sampler": "euler",
+    "extra": ""
+   }
+  },
+  {
+   "id": "sdxl",
+   "family": "sdxl",
+   "name": "SDXL 1.0",
+   "desc": "Light and versatile. Plays well with LoRAs.",
+   "badge": "Open license",
+   "kind": "precise",
+   "speed": 2,
+   "quality": 2,
+   "vram": 6,
+   "size": 7272719496,
+   "refs": false,
+   "refsOnly": false,
+   "note": "",
+   "files": [
+    {
+     "role": "model",
+     "repo": "stabilityai/stable-diffusion-xl-base-1.0",
+     "file": "sd_xl_base_1.0.safetensors"
+    },
+    {
+     "role": "vae",
+     "repo": "madebyollin/sdxl-vae-fp16-fix",
+     "file": "sdxl.vae.safetensors"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 25,
+    "cfg": 6.0,
+    "sampler": "dpm++2m",
+    "extra": ""
+   }
+  },
+  {
+   "id": "sdxl-turbo",
+   "family": "sdxl",
+   "name": "SDXL Turbo",
+   "desc": "Pictures in 4 steps on a modest GPU.",
+   "badge": "Non-commercial",
+   "kind": "fast",
+   "speed": 3,
+   "quality": 2,
+   "vram": 6,
+   "size": 7272723067,
+   "refs": false,
+   "refsOnly": false,
+   "note": "",
+   "files": [
+    {
+     "role": "model",
+     "repo": "stabilityai/sdxl-turbo",
+     "file": "sd_xl_turbo_1.0_fp16.safetensors"
+    },
+    {
+     "role": "vae",
+     "repo": "madebyollin/sdxl-vae-fp16-fix",
+     "file": "sdxl.vae.safetensors"
+    }
+   ],
+   "tune": {
+    "px": 768,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler_a",
+    "extra": ""
+   }
+  },
+  {
+   "id": "sd-turbo",
+   "family": "sd1",
+   "name": "SD Turbo",
+   "desc": "Tiny and instant. Best for quick sketches on small GPUs.",
+   "badge": "Non-commercial",
+   "kind": "fast",
+   "speed": 3,
+   "quality": 1,
+   "vram": 4,
+   "size": 5214561328,
+   "refs": false,
+   "refsOnly": false,
+   "note": "",
+   "files": [
+    {
+     "role": "model",
+     "repo": "stabilityai/sd-turbo",
+     "file": "sd_turbo.safetensors"
+    }
+   ],
+   "tune": {
+    "px": 512,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler_a",
+    "extra": ""
+   }
+  },
+  {
+   "id": "sd15",
+   "family": "sd1",
+   "name": "Stable Diffusion 1.5",
+   "desc": "The original. Very light, with Avoid support and endless LoRAs.",
+   "badge": "Open license",
+   "kind": "precise",
+   "speed": 3,
+   "quality": 1,
+   "vram": 4,
+   "size": 2132696762,
+   "refs": false,
+   "refsOnly": false,
+   "note": "",
+   "files": [
+    {
+     "role": "model",
+     "repo": "Comfy-Org/stable-diffusion-v1-5-archive",
+     "file": "v1-5-pruned-emaonly-fp16.safetensors"
+    }
+   ],
+   "tune": {
+    "px": 512,
+    "steps": 25,
+    "cfg": 7.0,
+    "sampler": "dpm++2m",
+    "extra": ""
+   }
+  }
+ ]
+}
