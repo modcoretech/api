@@ -19,6 +19,10 @@
    "name": "Chroma"
   },
   {
+   "id": "more",
+   "name": "More models"
+  },
+  {
    "id": "sd",
    "name": "Stable Diffusion"
   }
@@ -28,7 +32,6 @@
    "id": "flux2-klein",
    "family": "flux",
    "name": "FLUX.2 klein 4B",
-   "desc": "Fast. Draws and edits.",
    "badge": "",
    "kind": "fast",
    "speed": 3,
@@ -67,7 +70,6 @@
    "id": "flux2-klein-base",
    "family": "flux",
    "name": "FLUX.2 klein 4B Base",
-   "desc": "Slower, follows long prompts closely.",
    "badge": "",
    "kind": "precise",
    "speed": 1,
@@ -106,7 +108,6 @@
    "id": "flux2-klein-9b",
    "family": "flux",
    "name": "FLUX.2 klein 9B",
-   "desc": "Finer detail. Needs a stronger GPU.",
    "badge": "Personal use only",
    "kind": "fast",
    "speed": 2,
@@ -145,7 +146,6 @@
    "id": "flux2-klein-9b-base",
    "family": "flux",
    "name": "FLUX.2 klein 9B Base",
-   "desc": "Most exact. Slowest.",
    "badge": "Personal use only",
    "kind": "precise",
    "speed": 1,
@@ -181,10 +181,85 @@
    }
   },
   {
+   "id": "flux3-klein",
+   "family": "flux",
+   "name": "FLUX.3 klein",
+   "badge": "Personal use only",
+   "kind": "fast",
+   "speed": 3,
+   "quality": 3,
+   "vram": 8,
+   "size": 8984998592,
+   "refs": false,
+   "refsOnly": false,
+   "note": "",
+   "files": [
+    {
+     "role": "diffusion",
+     "repo": "leejet/flux-3-image-klein-GGUF",
+     "file": "flux3-image-klein-Q8_0.gguf"
+    },
+    {
+     "role": "vae",
+     "repo": "Comfy-Org/flux2-klein-4B",
+     "file": "split_files/vae/flux2-vae.safetensors"
+    },
+    {
+     "role": "llm",
+     "repo": "mradermacher/Qwen3-VL-4B-Instruct-abliterated-GGUF",
+     "file": "Qwen3-VL-4B-Instruct-abliterated.Q4_K_M.gguf"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 16,
+    "cfg": 1.0,
+    "sampler": "euler",
+    "extra": ""
+   }
+  },
+  {
+   "id": "flux3-klein-base",
+   "family": "flux",
+   "name": "FLUX.3 klein Base",
+   "badge": "Personal use only",
+   "kind": "precise",
+   "speed": 1,
+   "quality": 3,
+   "vram": 8,
+   "size": 8964551200,
+   "refs": false,
+   "refsOnly": false,
+   "note": "",
+   "files": [
+    {
+     "role": "diffusion",
+     "repo": "leejet/flux-3-image-klein-base-GGUF",
+     "file": "flux3-image-klein-base-Q8_0.gguf"
+    },
+    {
+     "role": "vae",
+     "repo": "Comfy-Org/flux2-klein-4B",
+     "file": "split_files/vae/flux2-vae.safetensors"
+    },
+    {
+     "role": "llm",
+     "repo": "mradermacher/Qwen3-VL-4B-Instruct-abliterated-GGUF",
+     "file": "Qwen3-VL-4B-Instruct-abliterated.Q4_K_M.gguf"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 20,
+    "cfg": 3.5,
+    "sampler": "euler",
+    "extra": ""
+   }
+  },
+  {
    "id": "flux1-schnell",
    "family": "flux",
    "name": "FLUX.1 schnell",
-   "desc": "Four steps, open license.",
    "badge": "Apache 2.0",
    "kind": "fast",
    "speed": 2,
@@ -228,7 +303,6 @@
    "id": "flux1-dev",
    "family": "flux",
    "name": "FLUX.1 dev",
-   "desc": "Rich detail.",
    "badge": "Non-commercial",
    "kind": "precise",
    "speed": 1,
@@ -272,7 +346,6 @@
    "id": "flux1-kontext",
    "family": "flux",
    "name": "FLUX.1 Kontext dev",
-   "desc": "Changes a picture you give it.",
    "badge": "Non-commercial",
    "kind": "precise",
    "speed": 1,
@@ -316,7 +389,6 @@
    "id": "zimage-turbo",
    "family": "zimage",
    "name": "Z-Image Turbo",
-   "desc": "Photo-real in 8 steps.",
    "badge": "",
    "kind": "fast",
    "speed": 3,
@@ -355,7 +427,6 @@
    "id": "zimage-base",
    "family": "zimage",
    "name": "Z-Image Base",
-   "desc": "More variety. Slower.",
    "badge": "",
    "kind": "precise",
    "speed": 1,
@@ -391,10 +462,47 @@
    }
   },
   {
+   "id": "qwen-image-21",
+   "family": "qwen",
+   "name": "Qwen-Image 2.1",
+   "badge": "",
+   "kind": "precise",
+   "speed": 2,
+   "quality": 3,
+   "vram": 12,
+   "size": 9900790328,
+   "refs": false,
+   "refsOnly": false,
+   "note": "",
+   "files": [
+    {
+     "role": "diffusion",
+     "repo": "leejet/Qwen-Image-2.1-GGUF",
+     "file": "qwen_image_2.1-Q4_0.gguf"
+    },
+    {
+     "role": "vae",
+     "repo": "Comfy-Org/Qwen-Image-2.1",
+     "file": "vae/qwen_image_2.1_vae_bf16.safetensors"
+    },
+    {
+     "role": "llm",
+     "repo": "mradermacher/Qwen3-VL-8B-Instruct-abliterated-v2.0-GGUF",
+     "file": "Qwen3-VL-8B-Instruct-abliterated-v2.0.Q4_K_M.gguf"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 25,
+    "cfg": 6.0,
+    "sampler": "euler",
+    "extra": ""
+   }
+  },
+  {
    "id": "qwen-image",
    "family": "qwen",
    "name": "Qwen-Image",
-   "desc": "Readable text in pictures. Heavy.",
    "badge": "",
    "kind": "precise",
    "speed": 1,
@@ -433,7 +541,6 @@
    "id": "qwen-image-edit",
    "family": "qwen",
    "name": "Qwen-Image Edit 2509",
-   "desc": "Edits pictures from instructions.",
    "badge": "",
    "kind": "precise",
    "speed": 1,
@@ -477,7 +584,6 @@
    "id": "qwen-image-edit-v1",
    "family": "qwen",
    "name": "Qwen-Image Edit",
-   "desc": "First Qwen edit model.",
    "badge": "",
    "kind": "precise",
    "speed": 1,
@@ -521,7 +627,6 @@
    "id": "chroma1-flash",
    "family": "chroma",
    "name": "Chroma1 Flash",
-   "desc": "Uncensored, 8 steps.",
    "badge": "Apache 2.0",
    "kind": "fast",
    "speed": 2,
@@ -560,7 +665,6 @@
    "id": "chroma1-hd",
    "family": "chroma",
    "name": "Chroma1 HD",
-   "desc": "Uncensored, varied.",
    "badge": "Apache 2.0",
    "kind": "precise",
    "speed": 1,
@@ -596,10 +700,123 @@
    }
   },
   {
+   "id": "ovis-image",
+   "family": "more",
+   "name": "Ovis-Image",
+   "badge": "",
+   "kind": "precise",
+   "speed": 2,
+   "quality": 3,
+   "vram": 10,
+   "size": 9676436964,
+   "refs": false,
+   "refsOnly": false,
+   "note": "",
+   "files": [
+    {
+     "role": "diffusion",
+     "repo": "leejet/Ovis-Image-7B-GGUF",
+     "file": "ovis_image-Q4_0.gguf"
+    },
+    {
+     "role": "vae",
+     "repo": "Comfy-Org/z_image_turbo",
+     "file": "split_files/vae/ae.safetensors"
+    },
+    {
+     "role": "llm",
+     "repo": "Comfy-Org/Ovis-Image",
+     "file": "split_files/text_encoders/ovis_2.5.safetensors"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 25,
+    "cfg": 5.0,
+    "sampler": "euler",
+    "extra": ""
+   }
+  },
+  {
+   "id": "anima",
+   "family": "more",
+   "name": "Anima",
+   "badge": "",
+   "kind": "precise",
+   "speed": 3,
+   "quality": 2,
+   "vram": 4,
+   "size": 3169966054,
+   "refs": false,
+   "refsOnly": false,
+   "note": "",
+   "files": [
+    {
+     "role": "diffusion",
+     "repo": "Bedovyy/Anima-GGUF",
+     "file": "anima-preview3-base-Q8_0.gguf"
+    },
+    {
+     "role": "vae",
+     "repo": "circlestone-labs/Anima",
+     "file": "split_files/vae/qwen_image_vae.safetensors"
+    },
+    {
+     "role": "llm",
+     "repo": "mradermacher/Qwen3-0.6B-Base-GGUF",
+     "file": "Qwen3-0.6B-Base.Q8_0.gguf"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 30,
+    "cfg": 6.0,
+    "sampler": "euler",
+    "extra": ""
+   }
+  },
+  {
+   "id": "ernie-turbo",
+   "family": "more",
+   "name": "ERNIE-Image Turbo",
+   "badge": "",
+   "kind": "fast",
+   "speed": 3,
+   "quality": 2,
+   "vram": 10,
+   "size": 7245458964,
+   "refs": false,
+   "refsOnly": false,
+   "note": "",
+   "files": [
+    {
+     "role": "diffusion",
+     "repo": "unsloth/ERNIE-Image-Turbo-GGUF",
+     "file": "ernie-image-turbo-Q4_0.gguf"
+    },
+    {
+     "role": "vae",
+     "repo": "Comfy-Org/ERNIE-Image",
+     "file": "vae/flux2-vae.safetensors"
+    },
+    {
+     "role": "llm",
+     "repo": "unsloth/Ministral-3-3B-Instruct-2512-GGUF",
+     "file": "Ministral-3-3B-Instruct-2512-Q4_K_M.gguf"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 8,
+    "cfg": 1.0,
+    "sampler": "euler",
+    "extra": ""
+   }
+  },
+  {
    "id": "sd35-large",
    "family": "sd",
    "name": "Stable Diffusion 3.5 Large",
-   "desc": "Good at text and prompts.",
    "badge": "Community license",
    "kind": "precise",
    "speed": 1,
@@ -643,7 +860,6 @@
    "id": "sd35-medium",
    "family": "sd",
    "name": "Stable Diffusion 3.5 Medium",
-   "desc": "Lighter. Encoders built in.",
    "badge": "Community license",
    "kind": "precise",
    "speed": 2,
@@ -672,7 +888,6 @@
    "id": "sdxl",
    "family": "sd",
    "name": "SDXL 1.0",
-   "desc": "Light and versatile.",
    "badge": "Open license",
    "kind": "precise",
    "speed": 2,
@@ -706,7 +921,6 @@
    "id": "sdxl-turbo",
    "family": "sd",
    "name": "SDXL Turbo",
-   "desc": "Four steps on a modest GPU.",
    "badge": "Non-commercial",
    "kind": "fast",
    "speed": 3,
@@ -740,7 +954,6 @@
    "id": "sd-turbo",
    "family": "sd",
    "name": "SD Turbo",
-   "desc": "Instant sketches on small GPUs.",
    "badge": "Non-commercial",
    "kind": "fast",
    "speed": 3,
@@ -769,7 +982,6 @@
    "id": "sd15",
    "family": "sd",
    "name": "Stable Diffusion 1.5",
-   "desc": "The original. Very light.",
    "badge": "Open license",
    "kind": "precise",
    "speed": 3,
