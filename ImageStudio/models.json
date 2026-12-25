@@ -1,41 +1,26 @@
 {
  "schema": 1,
- "about": "modcore Image Studio model catalog. Every file is a public, non-gated Hugging Face file. Text encoders are uncensored (abliterated) wherever the model uses an LLM encoder; CLIP and T5 encoders carry no refusal behaviour.",
+ "about": "modcore Image Studio model catalog. Public, non-gated Hugging Face files. LLM text encoders are uncensored (abliterated).",
  "families": [
   {
    "id": "flux",
-   "name": "FLUX",
-   "blurb": "Black Forest Labs models: FLUX.2 klein (newest, draws and edits), FLUX.1 and Kontext."
+   "name": "FLUX"
   },
   {
    "id": "zimage",
-   "name": "Z-Image",
-   "blurb": "Sharp, photographic, quick at 8 steps."
+   "name": "Z-Image"
   },
   {
    "id": "qwen",
-   "name": "Qwen-Image",
-   "blurb": "Best at text inside pictures, and strong at editing."
+   "name": "Qwen-Image"
   },
   {
    "id": "chroma",
-   "name": "Chroma",
-   "blurb": "An open, uncensored model built on FLUX.1 schnell."
+   "name": "Chroma"
   },
   {
-   "id": "sd3",
-   "name": "SD 3.5",
-   "blurb": "Large and medium Stable Diffusion 3.5."
-  },
-  {
-   "id": "sdxl",
-   "name": "SDXL",
-   "blurb": "Light, fast, with a huge LoRA ecosystem."
-  },
-  {
-   "id": "sd1",
-   "name": "SD 1.x and Turbo",
-   "blurb": "Very light. Runs on small GPUs."
+   "id": "sd",
+   "name": "Stable Diffusion"
   }
  ],
  "models": [
@@ -43,7 +28,7 @@
    "id": "flux2-klein",
    "family": "flux",
    "name": "FLUX.2 klein 4B",
-   "desc": "Fast. Great for trying ideas and editing pictures.",
+   "desc": "Fast. Draws and edits.",
    "badge": "",
    "kind": "fast",
    "speed": 3,
@@ -82,7 +67,7 @@
    "id": "flux2-klein-base",
    "family": "flux",
    "name": "FLUX.2 klein 4B Base",
-   "desc": "Follows long prompts closely and supports Avoid. Slower.",
+   "desc": "Slower, follows long prompts closely.",
    "badge": "",
    "kind": "precise",
    "speed": 1,
@@ -121,7 +106,7 @@
    "id": "flux2-klein-9b",
    "family": "flux",
    "name": "FLUX.2 klein 9B",
-   "desc": "Finer detail, better faces and hands. Needs a stronger GPU.",
+   "desc": "Finer detail. Needs a stronger GPU.",
    "badge": "Personal use only",
    "kind": "fast",
    "speed": 2,
@@ -160,7 +145,7 @@
    "id": "flux2-klein-9b-base",
    "family": "flux",
    "name": "FLUX.2 klein 9B Base",
-   "desc": "Most exact, with Avoid support. Slowest.",
+   "desc": "Most exact. Slowest.",
    "badge": "Personal use only",
    "kind": "precise",
    "speed": 1,
@@ -199,7 +184,7 @@
    "id": "flux1-schnell",
    "family": "flux",
    "name": "FLUX.1 schnell",
-   "desc": "Four steps, clean results, fully open license.",
+   "desc": "Four steps, open license.",
    "badge": "Apache 2.0",
    "kind": "fast",
    "speed": 2,
@@ -243,7 +228,7 @@
    "id": "flux1-dev",
    "family": "flux",
    "name": "FLUX.1 dev",
-   "desc": "Rich detail and strong prompt following.",
+   "desc": "Rich detail.",
    "badge": "Non-commercial",
    "kind": "precise",
    "speed": 1,
@@ -287,7 +272,7 @@
    "id": "flux1-kontext",
    "family": "flux",
    "name": "FLUX.1 Kontext dev",
-   "desc": "Changes a picture you give it: swap clothes, move objects, restyle. Edit only.",
+   "desc": "Changes a picture you give it.",
    "badge": "Non-commercial",
    "kind": "precise",
    "speed": 1,
@@ -331,7 +316,7 @@
    "id": "zimage-turbo",
    "family": "zimage",
    "name": "Z-Image Turbo",
-   "desc": "Photo-real and quick: 8 steps. A very good all-rounder.",
+   "desc": "Photo-real in 8 steps.",
    "badge": "",
    "kind": "fast",
    "speed": 3,
@@ -370,7 +355,7 @@
    "id": "zimage-base",
    "family": "zimage",
    "name": "Z-Image Base",
-   "desc": "More variety and control than Turbo, with Avoid support. Slower.",
+   "desc": "More variety. Slower.",
    "badge": "",
    "kind": "precise",
    "speed": 1,
@@ -409,7 +394,7 @@
    "id": "qwen-image",
    "family": "qwen",
    "name": "Qwen-Image",
-   "desc": "Draws readable text, signs and posters. Heavy: wants a strong GPU.",
+   "desc": "Readable text in pictures. Heavy.",
    "badge": "",
    "kind": "precise",
    "speed": 1,
@@ -448,7 +433,7 @@
    "id": "qwen-image-edit",
    "family": "qwen",
    "name": "Qwen-Image Edit 2509",
-   "desc": "Edits pictures from instructions, using one or more references. Edit only.",
+   "desc": "Edits pictures from instructions.",
    "badge": "",
    "kind": "precise",
    "speed": 1,
@@ -492,7 +477,7 @@
    "id": "qwen-image-edit-v1",
    "family": "qwen",
    "name": "Qwen-Image Edit",
-   "desc": "The first Qwen edit model. Lighter on instructions than 2509. Edit only.",
+   "desc": "First Qwen edit model.",
    "badge": "",
    "kind": "precise",
    "speed": 1,
@@ -536,7 +521,7 @@
    "id": "chroma1-flash",
    "family": "chroma",
    "name": "Chroma1 Flash",
-   "desc": "Chroma in 8 steps. Uncensored and quick.",
+   "desc": "Uncensored, 8 steps.",
    "badge": "Apache 2.0",
    "kind": "fast",
    "speed": 2,
@@ -575,7 +560,7 @@
    "id": "chroma1-hd",
    "family": "chroma",
    "name": "Chroma1 HD",
-   "desc": "Uncensored, varied, and responds well to Avoid.",
+   "desc": "Uncensored, varied.",
    "badge": "Apache 2.0",
    "kind": "precise",
    "speed": 1,
@@ -612,9 +597,9 @@
   },
   {
    "id": "sd35-large",
-   "family": "sd3",
+   "family": "sd",
    "name": "Stable Diffusion 3.5 Large",
-   "desc": "Good prompt following and typography.",
+   "desc": "Good at text and prompts.",
    "badge": "Community license",
    "kind": "precise",
    "speed": 1,
@@ -623,7 +608,7 @@
    "size": 21464384098,
    "refs": false,
    "refsOnly": false,
-   "note": "Not yet tested on every card.",
+   "note": "",
    "files": [
     {
      "role": "diffusion",
@@ -656,9 +641,9 @@
   },
   {
    "id": "sd35-medium",
-   "family": "sd3",
+   "family": "sd",
    "name": "Stable Diffusion 3.5 Medium",
-   "desc": "Lighter than Large. Text encoders are built in.",
+   "desc": "Lighter. Encoders built in.",
    "badge": "Community license",
    "kind": "precise",
    "speed": 2,
@@ -667,7 +652,7 @@
    "size": 11638004202,
    "refs": false,
    "refsOnly": false,
-   "note": "Not yet tested on every card.",
+   "note": "",
    "files": [
     {
      "role": "model",
@@ -685,9 +670,9 @@
   },
   {
    "id": "sdxl",
-   "family": "sdxl",
+   "family": "sd",
    "name": "SDXL 1.0",
-   "desc": "Light and versatile. Plays well with LoRAs.",
+   "desc": "Light and versatile.",
    "badge": "Open license",
    "kind": "precise",
    "speed": 2,
@@ -719,9 +704,9 @@
   },
   {
    "id": "sdxl-turbo",
-   "family": "sdxl",
+   "family": "sd",
    "name": "SDXL Turbo",
-   "desc": "Pictures in 4 steps on a modest GPU.",
+   "desc": "Four steps on a modest GPU.",
    "badge": "Non-commercial",
    "kind": "fast",
    "speed": 3,
@@ -753,9 +738,9 @@
   },
   {
    "id": "sd-turbo",
-   "family": "sd1",
+   "family": "sd",
    "name": "SD Turbo",
-   "desc": "Tiny and instant. Best for quick sketches on small GPUs.",
+   "desc": "Instant sketches on small GPUs.",
    "badge": "Non-commercial",
    "kind": "fast",
    "speed": 3,
@@ -782,9 +767,9 @@
   },
   {
    "id": "sd15",
-   "family": "sd1",
+   "family": "sd",
    "name": "Stable Diffusion 1.5",
-   "desc": "The original. Very light, with Avoid support and endless LoRAs.",
+   "desc": "The original. Very light.",
    "badge": "Open license",
    "kind": "precise",
    "speed": 3,
