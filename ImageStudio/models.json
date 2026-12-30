@@ -39,7 +39,6 @@
    "size": 7036000000,
    "refs": true,
    "refsOnly": false,
-   "note": "",
    "files": [
     {
      "role": "diffusion",
@@ -76,7 +75,6 @@
    "size": 7036000000,
    "refs": true,
    "refsOnly": false,
-   "note": "",
    "files": [
     {
      "role": "diffusion",
@@ -113,7 +111,6 @@
    "size": 10636000000,
    "refs": true,
    "refsOnly": false,
-   "note": "",
    "files": [
     {
      "role": "diffusion",
@@ -150,7 +147,6 @@
    "size": 10636000000,
    "refs": true,
    "refsOnly": false,
-   "note": "",
    "files": [
     {
      "role": "diffusion",
@@ -187,7 +183,6 @@
    "size": 8984998592,
    "refs": false,
    "refsOnly": false,
-   "note": "",
    "files": [
     {
      "role": "diffusion",
@@ -224,7 +219,6 @@
    "size": 8964551200,
    "refs": false,
    "refsOnly": false,
-   "note": "",
    "files": [
     {
      "role": "diffusion",
@@ -261,7 +255,6 @@
    "size": 12359990324,
    "refs": false,
    "refsOnly": false,
-   "note": "",
    "files": [
     {
      "role": "diffusion",
@@ -303,7 +296,6 @@
    "size": 12400909620,
    "refs": false,
    "refsOnly": false,
-   "note": "",
    "files": [
     {
      "role": "diffusion",
@@ -345,7 +337,6 @@
    "size": 12272721332,
    "refs": true,
    "refsOnly": true,
-   "note": "",
    "files": [
     {
      "role": "diffusion",
@@ -387,7 +378,6 @@
    "size": 9312745092,
    "refs": false,
    "refsOnly": false,
-   "note": "",
    "files": [
     {
      "role": "diffusion",
@@ -424,7 +414,6 @@
    "size": 6585419524,
    "refs": false,
    "refsOnly": false,
-   "note": "",
    "files": [
     {
      "role": "diffusion",
@@ -461,7 +450,6 @@
    "size": 9900790328,
    "refs": false,
    "refsOnly": false,
-   "note": "",
    "files": [
     {
      "role": "diffusion",
@@ -498,7 +486,6 @@
    "size": 16789654118,
    "refs": false,
    "refsOnly": false,
-   "note": "",
    "files": [
     {
      "role": "diffusion",
@@ -535,7 +522,6 @@
    "size": 17718271302,
    "refs": true,
    "refsOnly": true,
-   "note": "",
    "files": [
     {
      "role": "diffusion",
@@ -577,7 +563,6 @@
    "size": 17642773830,
    "refs": true,
    "refsOnly": true,
-   "note": "",
    "files": [
     {
      "role": "diffusion",
@@ -619,7 +604,6 @@
    "size": 10661293212,
    "refs": false,
    "refsOnly": false,
-   "note": "",
    "files": [
     {
      "role": "diffusion",
@@ -656,7 +640,6 @@
    "size": 10661293212,
    "refs": false,
    "refsOnly": false,
-   "note": "",
    "files": [
     {
      "role": "diffusion",
@@ -693,7 +676,6 @@
    "size": 9676436964,
    "refs": false,
    "refsOnly": false,
-   "note": "",
    "files": [
     {
      "role": "diffusion",
@@ -730,7 +712,6 @@
    "size": 3169966054,
    "refs": false,
    "refsOnly": false,
-   "note": "",
    "files": [
     {
      "role": "diffusion",
@@ -767,7 +748,6 @@
    "size": 7245458964,
    "refs": false,
    "refsOnly": false,
-   "note": "",
    "files": [
     {
      "role": "diffusion",
@@ -804,7 +784,6 @@
    "size": 21464384098,
    "refs": false,
    "refsOnly": false,
-   "note": "",
    "files": [
     {
      "role": "diffusion",
@@ -846,7 +825,6 @@
    "size": 11638004202,
    "refs": false,
    "refsOnly": false,
-   "note": "",
    "files": [
     {
      "role": "model",
@@ -873,7 +851,6 @@
    "size": 7272719496,
    "refs": false,
    "refsOnly": false,
-   "note": "",
    "files": [
     {
      "role": "model",
@@ -905,7 +882,6 @@
    "size": 7272723067,
    "refs": false,
    "refsOnly": false,
-   "note": "",
    "files": [
     {
      "role": "model",
@@ -937,7 +913,6 @@
    "size": 5214561328,
    "refs": false,
    "refsOnly": false,
-   "note": "",
    "files": [
     {
      "role": "model",
@@ -964,7 +939,6 @@
    "size": 2132696762,
    "refs": false,
    "refsOnly": false,
-   "note": "",
    "files": [
     {
      "role": "model",
@@ -978,6 +952,701 @@
     "cfg": 7.0,
     "sampler": "dpm++2m",
     "extra": ""
+   }
+  },
+  {
+   "id": "krea2-turbo",
+   "family": "more",
+   "name": "Krea 2 Turbo",
+   "kind": "fast",
+   "speed": 3,
+   "quality": 3,
+   "vram": 8,
+   "size": 10000000000,
+   "refs": false,
+   "refsOnly": false,
+   "files": [
+    {
+     "role": "diffusion",
+     "repo": "realrebelai/KREA-2_GGUFs",
+     "file": "TURBO/Krea-2-Turbo-Q4_K_M.gguf"
+    },
+    {
+     "role": "vae",
+     "repo": "Comfy-Org/Wan_2.1_ComfyUI_repackaged",
+     "file": "split_files/vae/wan_2.1_vae.safetensors"
+    },
+    {
+     "role": "llm",
+     "repo": "Qwen/Qwen3-VL-4B-Instruct-GGUF",
+     "file": "Qwen3VL-4B-Instruct-Q4_K_M.gguf"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 8,
+    "cfg": 1.0,
+    "sampler": "euler",
+    "extra": ""
+   }
+  },
+  {
+   "id": "krea2-raw",
+   "family": "more",
+   "name": "Krea 2 Raw",
+   "kind": "precise",
+   "speed": 1,
+   "quality": 3,
+   "vram": 8,
+   "size": 10000000000,
+   "refs": false,
+   "refsOnly": false,
+   "files": [
+    {
+     "role": "diffusion",
+     "repo": "realrebelai/KREA-2_GGUFs",
+     "file": "BASE/Krea-2-Base-Q4_K_M.gguf"
+    },
+    {
+     "role": "vae",
+     "repo": "Comfy-Org/Wan_2.1_ComfyUI_repackaged",
+     "file": "split_files/vae/wan_2.1_vae.safetensors"
+    },
+    {
+     "role": "llm",
+     "repo": "Qwen/Qwen3-VL-4B-Instruct-GGUF",
+     "file": "Qwen3VL-4B-Instruct-Q4_K_M.gguf"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 20,
+    "cfg": 7.0,
+    "sampler": "euler",
+    "extra": ""
+   }
+  },
+  {
+   "id": "ideogram-46",
+   "family": "more",
+   "name": "Ideogram 4.6 dev",
+   "kind": "precise",
+   "speed": 2,
+   "quality": 3,
+   "vram": 10,
+   "size": 11000000000,
+   "refs": true,
+   "refsOnly": false,
+   "files": [
+    {
+     "role": "diffusion",
+     "repo": "leejet/Ideogram-4.6-dev-GGUF",
+     "file": "ideogram_4.6-Q4_K_M.gguf"
+    },
+    {
+     "role": "vae",
+     "repo": "Comfy-Org/flux2-klein-4B",
+     "file": "split_files/vae/flux2-vae.safetensors"
+    },
+    {
+     "role": "llm",
+     "repo": "unsloth/Qwen3-VL-8B-Instruct-GGUF",
+     "file": "Qwen3-VL-8B-Instruct-Q4_K_M.gguf"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 12,
+    "cfg": 1.0,
+    "sampler": "euler",
+    "extra": ""
+   }
+  },
+  {
+   "id": "hidream-o1-dev",
+   "family": "more",
+   "name": "HiDream-O1 Dev",
+   "kind": "fast",
+   "speed": 2,
+   "quality": 3,
+   "vram": 10,
+   "size": 6980000000,
+   "refs": false,
+   "refsOnly": false,
+   "files": [
+    {
+     "role": "model",
+     "repo": "Solictous/HiDream-O1-Image-GGUF",
+     "file": "hidream_o1_image_dev_q5_0_akv.gguf"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 28,
+    "cfg": 1.0,
+    "sampler": "lcm",
+    "extra": "--extra-sample-args noise_scale_start=7.5,noise_scale_end=7.5,noise_clip_std=2.5"
+   }
+  },
+  {
+   "id": "hidream-o1",
+   "family": "more",
+   "name": "HiDream-O1",
+   "kind": "precise",
+   "speed": 1,
+   "quality": 3,
+   "vram": 10,
+   "size": 6980000000,
+   "refs": false,
+   "refsOnly": false,
+   "files": [
+    {
+     "role": "model",
+     "repo": "Solictous/HiDream-O1-Image-GGUF",
+     "file": "hidream_o1_image_q5_0_akv.gguf"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 50,
+    "cfg": 5.0,
+    "sampler": "euler",
+    "extra": ""
+   }
+  },
+  {
+   "id": "zimage-l2p",
+   "family": "zimage",
+   "name": "Z-Image L2P",
+   "kind": "precise",
+   "speed": 1,
+   "quality": 3,
+   "vram": 12,
+   "size": 22100000000,
+   "refs": false,
+   "refsOnly": false,
+   "files": [
+    {
+     "role": "diffusion",
+     "repo": "zhen-nan/L2P",
+     "file": "model-1k-merge.safetensors"
+    },
+    {
+     "role": "llm",
+     "repo": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+     "file": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 30,
+    "cfg": 2.0,
+    "sampler": "euler",
+    "extra": "--type bf16"
+   }
+  },
+  {
+   "id": "ssd-1b",
+   "family": "more",
+   "name": "SSD-1B",
+   "kind": "precise",
+   "speed": 3,
+   "quality": 2,
+   "vram": 6,
+   "size": 4470000000,
+   "refs": false,
+   "refsOnly": false,
+   "files": [
+    {
+     "role": "model",
+     "repo": "segmind/SSD-1B",
+     "file": "SSD-1B-A1111.safetensors"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 25,
+    "cfg": 7.0,
+    "sampler": "euler_a",
+    "extra": ""
+   }
+  },
+  {
+   "id": "segmind-vega",
+   "family": "more",
+   "name": "Segmind Vega",
+   "kind": "precise",
+   "speed": 3,
+   "quality": 2,
+   "vram": 4,
+   "size": 3290000000,
+   "refs": false,
+   "refsOnly": false,
+   "files": [
+    {
+     "role": "model",
+     "repo": "segmind/Segmind-Vega",
+     "file": "segmind-vega.safetensors"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 25,
+    "cfg": 7.0,
+    "sampler": "euler_a",
+    "extra": ""
+   }
+  },
+  {
+   "id": "chroma1-radiance",
+   "family": "chroma",
+   "name": "Chroma1 Radiance",
+   "kind": "precise",
+   "speed": 1,
+   "quality": 3,
+   "vram": 10,
+   "size": 15060000000,
+   "refs": false,
+   "refsOnly": false,
+   "files": [
+    {
+     "role": "diffusion",
+     "repo": "silveroxides/Chroma1-Radiance-GGUF",
+     "file": "Chroma1-Radiance-v0.4/Chroma1-Radiance-v0.4-Q8_0.gguf"
+    },
+    {
+     "role": "t5xxl",
+     "repo": "comfyanonymous/flux_text_encoders",
+     "file": "t5xxl_fp8_e4m3fn.safetensors"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 20,
+    "cfg": 4.0,
+    "sampler": "euler",
+    "extra": ""
+   }
+  },
+  {
+   "id": "fibo2-dev",
+   "family": "more",
+   "name": "Fibo 2.0 Dev",
+   "kind": "precise",
+   "speed": 1,
+   "quality": 3,
+   "vram": 10,
+   "size": 9200000000,
+   "refs": true,
+   "refsOnly": false,
+   "files": [
+    {
+     "role": "diffusion",
+     "repo": "Comfy-Org/Fibo-2.0",
+     "file": "diffusion_models/fibo2_dev_int8_convrot.safetensors"
+    },
+    {
+     "role": "vae",
+     "repo": "Comfy-Org/Fibo-2.0",
+     "file": "vae/flux2-vae.safetensors"
+    },
+    {
+     "role": "llm",
+     "repo": "Qwen/Qwen3-VL-4B-Instruct-GGUF",
+     "file": "Qwen3VL-4B-Instruct-Q4_K_M.gguf"
+    },
+    {
+     "role": "vision",
+     "repo": "Qwen/Qwen3-VL-4B-Instruct-GGUF",
+     "file": "mmproj-Qwen3VL-4B-Instruct-Q8_0.gguf"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 20,
+    "cfg": 5.0,
+    "sampler": "euler",
+    "extra": ""
+   }
+  },
+  {
+   "id": "fibo2-edit-turbo",
+   "family": "more",
+   "name": "Fibo 2.0 Edit Turbo",
+   "kind": "fast",
+   "speed": 3,
+   "quality": 3,
+   "vram": 10,
+   "size": 9200000000,
+   "refs": true,
+   "refsOnly": true,
+   "files": [
+    {
+     "role": "diffusion",
+     "repo": "Comfy-Org/Fibo-2.0",
+     "file": "diffusion_models/fibo2_edit_turbo_int8_convrot.safetensors"
+    },
+    {
+     "role": "vae",
+     "repo": "Comfy-Org/Fibo-2.0",
+     "file": "vae/flux2-vae.safetensors"
+    },
+    {
+     "role": "llm",
+     "repo": "Qwen/Qwen3-VL-4B-Instruct-GGUF",
+     "file": "Qwen3VL-4B-Instruct-Q4_K_M.gguf"
+    },
+    {
+     "role": "vision",
+     "repo": "Qwen/Qwen3-VL-4B-Instruct-GGUF",
+     "file": "mmproj-Qwen3VL-4B-Instruct-Q8_0.gguf"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler",
+    "extra": ""
+   }
+  },
+  {
+   "id": "longcat-image",
+   "family": "more",
+   "name": "LongCat Image",
+   "kind": "precise",
+   "speed": 2,
+   "quality": 3,
+   "vram": 8,
+   "size": 8700000000,
+   "refs": false,
+   "refsOnly": false,
+   "files": [
+    {
+     "role": "diffusion",
+     "repo": "vantagewithai/LongCat-Image-GGUF",
+     "file": "comfy/LongCat-Image-Q4_K_M.gguf"
+    },
+    {
+     "role": "vae",
+     "repo": "Comfy-Org/z_image_turbo",
+     "file": "split_files/vae/ae.safetensors"
+    },
+    {
+     "role": "llm",
+     "repo": "mradermacher/Qwen2.5-VL-7B-Instruct-GGUF",
+     "file": "Qwen2.5-VL-7B-Instruct.Q4_K_M.gguf"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 20,
+    "cfg": 5.0,
+    "sampler": "euler",
+    "extra": "--flow-shift 3"
+   }
+  },
+  {
+   "id": "longcat-image-edit",
+   "family": "more",
+   "name": "LongCat Image Edit",
+   "kind": "precise",
+   "speed": 2,
+   "quality": 3,
+   "vram": 8,
+   "size": 9740000000,
+   "refs": true,
+   "refsOnly": true,
+   "files": [
+    {
+     "role": "diffusion",
+     "repo": "vantagewithai/LongCat-Image-Edit-GGUF",
+     "file": "LongCat-Image-Edit-Q4_K_M.gguf"
+    },
+    {
+     "role": "vae",
+     "repo": "Comfy-Org/z_image_turbo",
+     "file": "split_files/vae/ae.safetensors"
+    },
+    {
+     "role": "llm",
+     "repo": "mradermacher/Qwen2.5-VL-7B-Instruct-GGUF",
+     "file": "Qwen2.5-VL-7B-Instruct.Q4_K_M.gguf"
+    },
+    {
+     "role": "vision",
+     "repo": "mradermacher/Qwen2.5-VL-7B-Instruct-GGUF",
+     "file": "Qwen2.5-VL-7B-Instruct.mmproj-Q8_0.gguf"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 20,
+    "cfg": 5.0,
+    "sampler": "euler",
+    "extra": "--flow-shift 3"
+   }
+  },
+  {
+   "id": "minit2i",
+   "family": "more",
+   "name": "MiniT2I",
+   "kind": "precise",
+   "speed": 2,
+   "quality": 1,
+   "vram": 4,
+   "size": 4160000000,
+   "refs": false,
+   "refsOnly": false,
+   "files": [
+    {
+     "role": "diffusion",
+     "repo": "MiniT2I/MiniT2I",
+     "file": "minit2i-b-16/transformer/diffusion_pytorch_model.safetensors"
+    },
+    {
+     "role": "t5xxl",
+     "repo": "google/flan-t5-large",
+     "file": "model.safetensors"
+    }
+   ],
+   "tune": {
+    "px": 512,
+    "steps": 100,
+    "cfg": 6.0,
+    "sampler": "euler",
+    "extra": ""
+   }
+  },
+  {
+   "id": "mage-flow-turbo",
+   "family": "more",
+   "name": "Mage-Flow Turbo",
+   "kind": "fast",
+   "speed": 3,
+   "quality": 2,
+   "vram": 10,
+   "size": 11080000000,
+   "refs": false,
+   "refsOnly": false,
+   "files": [
+    {
+     "role": "diffusion",
+     "repo": "Comfy-Org/Mage-Flow",
+     "file": "diffusion_models/mage_flow_turbo_bf16.safetensors"
+    },
+    {
+     "role": "vae",
+     "repo": "Comfy-Org/Mage-Flow",
+     "file": "vae/mage_flow_vae_bf16.safetensors"
+    },
+    {
+     "role": "llm",
+     "repo": "Qwen/Qwen3-VL-4B-Instruct-GGUF",
+     "file": "Qwen3VL-4B-Instruct-Q4_K_M.gguf"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler",
+    "extra": ""
+   }
+  },
+  {
+   "id": "mage-flow-edit",
+   "family": "more",
+   "name": "Mage-Flow Edit",
+   "kind": "precise",
+   "speed": 2,
+   "quality": 2,
+   "vram": 10,
+   "size": 11920000000,
+   "refs": true,
+   "refsOnly": true,
+   "files": [
+    {
+     "role": "diffusion",
+     "repo": "Comfy-Org/Mage-Flow",
+     "file": "diffusion_models/mage_flow_edit_bf16.safetensors"
+    },
+    {
+     "role": "vae",
+     "repo": "Comfy-Org/Mage-Flow",
+     "file": "vae/mage_flow_vae_bf16.safetensors"
+    },
+    {
+     "role": "llm",
+     "repo": "Qwen/Qwen3-VL-4B-Instruct-GGUF",
+     "file": "Qwen3VL-4B-Instruct-Q4_K_M.gguf"
+    },
+    {
+     "role": "vision",
+     "repo": "Qwen/Qwen3-VL-4B-Instruct-GGUF",
+     "file": "mmproj-Qwen3VL-4B-Instruct-F16.gguf"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 20,
+    "cfg": 4.0,
+    "sampler": "euler",
+    "extra": ""
+   }
+  },
+  {
+   "id": "boogu-image",
+   "family": "more",
+   "name": "Boogu Image",
+   "kind": "precise",
+   "speed": 1,
+   "quality": 3,
+   "vram": 12,
+   "size": 25970000000,
+   "refs": false,
+   "refsOnly": false,
+   "files": [
+    {
+     "role": "diffusion",
+     "repo": "Comfy-Org/Boogu-Image",
+     "file": "diffusion_models/boogu_image_base_bf16.safetensors"
+    },
+    {
+     "role": "vae",
+     "repo": "Comfy-Org/z_image_turbo",
+     "file": "split_files/vae/ae.safetensors"
+    },
+    {
+     "role": "llm",
+     "repo": "unsloth/Qwen3-VL-8B-Instruct-GGUF",
+     "file": "Qwen3-VL-8B-Instruct-Q4_K_M.gguf"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 28,
+    "cfg": 4.0,
+    "sampler": "euler",
+    "extra": ""
+   }
+  },
+  {
+   "id": "boogu-image-edit",
+   "family": "more",
+   "name": "Boogu Image Edit",
+   "kind": "precise",
+   "speed": 1,
+   "quality": 3,
+   "vram": 12,
+   "size": 27130000000,
+   "refs": true,
+   "refsOnly": true,
+   "files": [
+    {
+     "role": "diffusion",
+     "repo": "Comfy-Org/Boogu-Image",
+     "file": "diffusion_models/boogu_image_edit_bf16.safetensors"
+    },
+    {
+     "role": "vae",
+     "repo": "Comfy-Org/z_image_turbo",
+     "file": "split_files/vae/ae.safetensors"
+    },
+    {
+     "role": "llm",
+     "repo": "unsloth/Qwen3-VL-8B-Instruct-GGUF",
+     "file": "Qwen3-VL-8B-Instruct-Q4_K_M.gguf"
+    },
+    {
+     "role": "vision",
+     "repo": "unsloth/Qwen3-VL-8B-Instruct-GGUF",
+     "file": "mmproj-F16.gguf"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 28,
+    "cfg": 4.0,
+    "sampler": "euler",
+    "extra": ""
+   }
+  },
+  {
+   "id": "nucleus-image",
+   "family": "more",
+   "name": "Nucleus-Image",
+   "kind": "precise",
+   "speed": 1,
+   "quality": 3,
+   "vram": 16,
+   "size": 17980000000,
+   "refs": false,
+   "refsOnly": false,
+   "files": [
+    {
+     "role": "diffusion",
+     "repo": "stduhpf/Nucleus-Image-sdcpp",
+     "file": "Nucleus-Image-Q5_1.gguf"
+    },
+    {
+     "role": "vae",
+     "repo": "Comfy-Org/Qwen-Image_ComfyUI",
+     "file": "split_files/vae/qwen_image_vae.safetensors"
+    },
+    {
+     "role": "llm",
+     "repo": "Qwen/Qwen3-VL-8B-Instruct-GGUF",
+     "file": "Qwen3VL-8B-Instruct-Q4_K_M.gguf"
+    }
+   ],
+   "tune": {
+    "px": 768,
+    "steps": 24,
+    "cfg": 4.5,
+    "sampler": "euler",
+    "extra": ""
+   }
+  },
+  {
+   "id": "qwen-image-edit-2511",
+   "family": "qwen",
+   "name": "Qwen-Image Edit 2511",
+   "kind": "precise",
+   "speed": 1,
+   "quality": 3,
+   "vram": 16,
+   "size": 17700000000,
+   "refs": true,
+   "refsOnly": true,
+   "files": [
+    {
+     "role": "diffusion",
+     "repo": "unsloth/Qwen-Image-Edit-2511-GGUF",
+     "file": "qwen-image-edit-2511-Q4_0.gguf"
+    },
+    {
+     "role": "vae",
+     "repo": "QuantStack/Qwen-Image-GGUF",
+     "file": "VAE/Qwen_Image-VAE.safetensors"
+    },
+    {
+     "role": "llm",
+     "repo": "mradermacher/Qwen2.5-VL-7B-Instruct-abliterated-GGUF",
+     "file": "Qwen2.5-VL-7B-Instruct-abliterated.Q4_K_M.gguf"
+    },
+    {
+     "role": "vision",
+     "repo": "mradermacher/Qwen2.5-VL-7B-Instruct-abliterated-GGUF",
+     "file": "Qwen2.5-VL-7B-Instruct-abliterated.mmproj-Q8_0.gguf"
+    }
+   ],
+   "tune": {
+    "px": 1024,
+    "steps": 20,
+    "cfg": 2.5,
+    "sampler": "euler",
+    "extra": "--flow-shift 3 --model-args qwen_image_zero_cond_t=true"
    }
   }
  ]
